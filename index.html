@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <section class="dashboard">
+        <h1 class="website-title">Job Application Tracker</h1>
+
+        <div class="dashboard-cards">
+            <div class="card">
+                <p>Total</p>
+                <h2 id="total-count">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Interview</p>
+                <h2 id="interview-count" class="green">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Rejected</p>
+                <h2 id="rejected-count" class="red">0</h2>
+            </div>
+        </div>
+    </section>
+
+    
+    
+    
+    <section class="jobs-section">
+
+        <div class="jobs-header">
+            <h2>Available Jobs</h2>
+            <p id="jobs-count">0 jobs</p>
+        </div>
+
+        <div class="tabs">
+            <button id="all-tab" class="tab-btn active-tab">All</button>
+            <button id="interview-tab" class="tab-btn">Interview</button>
+            <button id="rejected-tab" class="tab-btn">Rejected</button>
+        </div>
+
+        <div id="jobs-container" class="jobs-container"></div>
+
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
